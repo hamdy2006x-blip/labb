@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI at Work</title>
+  <link rel="stylesheet" href="career.css">
+</head>
+<body>
+  <main>
+    <h1>AI at Work</h1>
+    <p>Welcome to the course! Here you will explore 8 lessons about AI in the workplace. Each lesson is followed by a quiz you must complete before moving forward.</p>
+
+    <!-- Lesson 1 -->
+    <section class="lesson" id="lesson1">
+      <h2>Lesson 1: Introduction to AI at Work</h2>
+      <p>Artificial Intelligence is transforming workplaces by automating tasks and improving decision-making. Employees need to adapt to these changes to stay relevant.</p>
+      <div class="video">
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/2ePf9rue1Ao" frameborder="0" allowfullscreen></iframe>
+      </div>
+      <form class="quiz" data-next="lesson2">
+        <p>Quiz: What is one major benefit of AI at work?</p>
+        <label><input type="radio" name="q1" value="automation"> Automation</label><br>
+        <label><input type="radio" name="q1" value="slower"> Slower processes</label><br>
+        <label><input type="radio" name="q1" value="confusion"> Confusion</label><br>
+        <button type="submit">Submit</button>
+      </form>
+    </section>
+
+    <!-- Lesson 2 -->
+    <section class="lesson hidden" id="lesson2">
+      <h2>Lesson 2: Automation</h2>
+      <p>AI helps automate repetitive tasks, which allows employees to focus on more creative and complex work. This increases efficiency and reduces errors.</p>
+      <div class="video">
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/ZJixNvx9BAc" frameborder="0" allowfullscreen></iframe>
+      </div>
+      <form class="quiz" data-next="lesson3">
+        <p>Quiz: What does automation allow employees to do?</p>
+        <label><input type="radio" name="q2" value="focus"> Focus on creative tasks</label><br>
+        <label><input type="radio" name="q2" value="nothing"> Do nothing</label><br>
+        <label><input type="radio" name="q2" value="errors"> Make more errors</label><br>
+        <button type="submit">Submit</button>
+      </form>
+    </section>
+
+    <!-- Lesson 3 -->
+    <section class="lesson hidden" id="lesson3">
+      <h2>Lesson 3: Decision Support</h2>
+      <p>AI provides valuable data-driven insights that help employees and managers make better decisions quickly and effectively.</p>
+      <form class="quiz" data-next="lesson4">
+        <p>Quiz: What does AI provide to support decisions?</p>
+        <label><input type="radio" name="q3" value="insights"> Data-driven insights</label><br>
+        <label><input type="radio" name="q3" value="guesses"> Random guesses</label><br>
+        <button type="submit">Submit</button>
+      </form>
+    </section>
+
+    <!-- Lesson 4 -->
+    <section class="lesson hidden" id="lesson4">
+      <h2>Lesson 4: Communication</h2>
+      <p>AI improves workplace communication with chatbots, translation tools, and scheduling assistants.</p>
+      <form class="quiz" data-next="lesson5">
+        <p>Quiz: Name one way AI improves communication.</p>
+        <label><input type="radio" name="q4" value="chatbots"> Chatbots</label><br>
+        <label><input type="radio" name="q4" value="silence"> Silence</label><br>
+        <button type="submit">Submit</button>
+      </form>
+    </section>
+
+    <!-- Lesson 5 -->
+    <section class="lesson hidden" id="lesson5">
+      <h2>Lesson 5: Productivity</h2>
+      <p>AI tools can schedule meetings, manage tasks, and reduce workload, making teams more productive.</p>
+      <form class="quiz" data-next="lesson6">
+        <p>Quiz: How does AI improve productivity?</p>
+        <label><input type="radio" name="q5" value="scheduling"> Scheduling and task management</label><br>
+        <label><input type="radio" name="q5" value="delay"> Delaying tasks</label><br>
+        <button type="submit">Submit</button>
+      </form>
+    </section>
+
+    <!-- Lesson 6 -->
+    <section class="lesson hidden" id="lesson6">
+      <h2>Lesson 6: Customer Service</h2>
+      <p>AI powers chatbots and support systems that provide instant help and improve customer satisfaction.</p>
+      <form class="quiz" data-next="lesson7">
+        <p>Quiz: What is one AI tool used in customer service?</p>
+        <label><input type="radio" name="q6" value="chatbots"> Chatbots</label><br>
+        <label><input type="radio" name="q6" value="waiting"> Long waiting times</label><br>
+        <button type="submit">Submit</button>
+      </form>
+    </section>
+
+    <!-- Lesson 7 -->
+    <section class="lesson hidden" id="lesson7">
+      <h2>Lesson 7: Data Analysis</h2>
+      <p>AI analyzes large datasets quickly, finding patterns and trends that humans might miss.</p>
+      <form class="quiz" data-next="lesson8">
+        <p>Quiz: What does AI help discover in data?</p>
+        <label><input type="radio" name="q7" value="patterns"> Patterns and trends</label><br>
+        <label><input type="radio" name="q7" value="random"> Random noise</label><br>
+        <button type="submit">Submit</button>
+      </form>
+    </section>
+
+    <!-- Lesson 8 -->
+    <section class="lesson hidden" id="lesson8">
+      <h2>Lesson 8: Future of AI at Work</h2>
+      <p>The future of AI promises smarter tools, greater efficiency, and a need for continuous learning by employees.</p>
+      <form class="quiz">
+        <p>Quiz: What do employees need for the future of AI?</p>
+        <label><input type="radio" name="q8" value="learning"> Continuous learning</label><br>
+        <label><input type="radio" name="q8" value="stop"> Stop learning</label><br>
+        <button type="submit">Finish</button>
+      </form>
+    </section>
+  </main>
+  <script src="career.js"></script>
+</body>
+</html>

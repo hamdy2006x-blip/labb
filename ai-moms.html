@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Basics for Mothers - Unit 1</title>
+  <link rel="stylesheet" href="ai-moms.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <a href="index.html"><i class="fas fa-home"></i></a>
+    <a href="about.html"><i class="fas fa-info-circle"></i></a>
+    <a href="courses.html"><i class="fas fa-graduation-cap"></i></a>
+    <a href="contact.html"><i class="fas fa-envelope"></i></a>
+  </aside>
+
+  <div class="container">
+    <h1>Welcome to U.1</h1>
+    <div class="cards">
+      <!-- 8 دروس -->
+      <button class="lesson-btn" data-index="0">Lesson 1</button>
+      <button class="lesson-btn" data-index="1">Lesson 2</button>
+      <button class="lesson-btn" data-index="2">Lesson 3</button>
+      <button class="lesson-btn" data-index="3">Lesson 4</button>
+      <button class="lesson-btn" data-index="4">Lesson 5</button>
+      <button class="lesson-btn" data-index="5">Lesson 6</button>
+      <button class="lesson-btn" data-index="6">Lesson 7</button>
+      <button class="lesson-btn" data-index="7">Lesson 8</button>
+    </div>
+
+    <div class="video-nav">
+      <button id="prevBtn" disabled>⬅</button>
+      <iframe id="lessonFrame" width="1000" height="560" src="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      <button id="nextBtn" disabled>➡</button>
+    </div>
+
+    <p id="lessonTitle">Select a lesson to start</p>
+  </div>
+
+  <script src="ai-moms.js"></script>
+</body>
+</html>
